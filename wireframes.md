@@ -1,0 +1,1 @@
+![Focalize Wireframes](https://github.com/sunaynab/focalize/blob/master/Wireframes.pdf)
