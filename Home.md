@@ -7,7 +7,7 @@ Welcome to the focalize wiki!
 [Component Hierarchy](component-hierarchy)  
 [Sample State](sample-state)    
 [Routes](routes)    
-[Schema](schema) 
+[Schema](schema)  
 [MVP list](mvp-list)  
  
   
