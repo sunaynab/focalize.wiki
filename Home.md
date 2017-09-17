@@ -2,12 +2,17 @@ Welcome to the focalize wiki!
 
 # Focalize Proposal
 
-[Focalize Heroku]()  
-[MVP list](mvp-list)  
-[Schema](schema)  
-[Routes](routes)  
+[Focalize Heroku]()
+[Wireframes](wireframes)
+[Component Hierarchy](component-hierarchy)
 [Sample State](sample-state)  
-[Component Hierarchy](component-hierarchy)  
-[Wireframes](wireframes)  
+[Routes](routes)  
+[Schema](schema) 
+[MVP list](mvp-list)  
+ 
+  
+  
+  
+  
 
 
