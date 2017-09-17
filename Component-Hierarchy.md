@@ -35,3 +35,9 @@
 * `AddPhotoFormContainer` + `PhotoForm`
   + Route: `/#/photos/new`
   + State: `errors.photoForm`
+* `FollowingIndexContainer` + `PhotosIndex`
+  + Route: `/#/following`
+  + State: `users`, `photos`
+  + Components:
+    - `PhotoIndexItem`
+      - State: `photos[:id]`,`users[:id]`, `ui`
