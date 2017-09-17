@@ -33,4 +33,4 @@
 | `created_at`        | datetime   | not null                       |
 | `updated_at`        | datetime   | not null                       |
 
-* `follower_id` and `user_following_id` references `users`
+* `follower_id` and `user_following_id` reference `users`
