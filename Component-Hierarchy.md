@@ -29,15 +29,15 @@
   + Components: 
     - `PhotoIndexItem`
       - State: `photos[:id]`, `users[:id]`, `ui`
-* `PhotoShowContainer` + `PhotoShow`
-  + Route: `/#/photos/:photoId`
-  + State: `photo[:id]`, `users[:id]`, `ui`
-* `AddPhotoFormContainer` + `PhotoForm`
-  + Route: `/#/photos/new`
-  + State: `errors.photoForm`
 * `FollowingIndexContainer` + `PhotosIndex`
   + Route: `/#/following`
   + State: `users`, `photos`
   + Components:
     - `PhotoIndexItem`
       - State: `photos[:id]`,`users[:id]`, `ui`
+* `PhotoShowContainer` + `PhotoShow`
+  + Route: `/#/photos/:photoId`
+  + State: `photo[:id]`, `users[:id]`, `ui`
+* `AddPhotoFormContainer` + `PhotoForm`
+  + Route: `/#/photos/new`
+  + State: `errors.photoForm`
