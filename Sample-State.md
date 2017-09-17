@@ -59,7 +59,8 @@
       id: 23,
       username: "dslr_only",
       img_url: "https://images.unsplash.com/photo-1495558761807-e324eceafffa?ixlib=rb-0.3.5&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080&fit=max&s=1d041d3178e83b1be7f3235c57c40233",
-      following_user_ids: [25]
+      following_user_ids: [25],
+      followers_user_ids: [11]
     }
   }
 }
