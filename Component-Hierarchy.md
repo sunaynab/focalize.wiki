@@ -14,7 +14,7 @@
 ### Session
 * `SessionFormContainer` + `SessionForm`
   + Route: `/#/signin` and `/#/createnewaccount`
-  + state: `errors.signin`
+  + State: `errors.signin`
 
 ### Photos
 * `PhotosContainer` + `PhotoIndex`
