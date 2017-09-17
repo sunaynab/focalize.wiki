@@ -22,6 +22,6 @@
 * `/createnewaccount`
 * `/feed` - Home Feed
 * `/following` - Following page
-* `/users/:userId - User Profile
+* `/users/:userId` - User Profile
 * `/photos/new` - Upload a Photo
 * `/photos/:photoId` - Photo Details
