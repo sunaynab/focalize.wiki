@@ -1,7 +1,7 @@
 ## `users`
 
-| Column Name        | data type  | details                  |
-|:------------------|:----------:|--------------------------:|
+| Column Name       | data type  | details                   |
+|:------------------|:----------:|:--------------------------|
 | `id`              | integer    | not null, primary key     |
 | `username`        | string     | not null, indexed         |
 | `email`           | string     | not null, indexed, unique |
@@ -14,7 +14,7 @@
 ## `photos`
 
 | Column Name   | data type  | details                        |
-|:--------------|:----------:|-------------------------------:|
+|:--------------|:----------:|:-------------------------------|
 | `id`          | integer    | not null, primary key          |
 | `image_url`   | string     | not null, indexed              |
 | `user_id`     | integer    | not null, indexed, foreign key | 
@@ -26,7 +26,7 @@
 ## `follows`
 
 | Column Name         | data type | details                         |
-|:--------------------|:----------:|-------------------------------:|
+|:--------------------|:----------:|:-------------------------------|
 | `id`                | integer    | not null, primary key          |
 | `follower_id`       | integer    | not null, indexed, foreign key |
 | `user_following_id` | integer    | not null, indexed, foreign key |
