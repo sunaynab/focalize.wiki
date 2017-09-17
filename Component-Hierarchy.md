@@ -23,6 +23,12 @@
   + Components:
     - `PhotoIndexItem`
       - State: `photos[:id]`,`users[:id]`, `ui`
+* `PhotoShowContainer` + `PhotoShow`
+  + Route: `/#/photos/:photoId`
+  + State: `photo[:id]`, `users[:id]`, `ui`
+* `AddPhotoFormContainer` + `PhotoForm`
+  + Route: `/#/photos/new`
+  + State: `errors.photoForm`
 * `ProfileIndexContainer` + `PhotosIndex`
   + Route: `/#/users/:userId`
   + State: 
@@ -35,9 +41,3 @@
   + Components:
     - `PhotoIndexItem`
       - State: `photos[:id]`,`users[:id]`, `ui`
-* `PhotoShowContainer` + `PhotoShow`
-  + Route: `/#/photos/:photoId`
-  + State: `photo[:id]`, `users[:id]`, `ui`
-* `AddPhotoFormContainer` + `PhotoForm`
-  + Route: `/#/photos/new`
-  + State: `errors.photoForm`
