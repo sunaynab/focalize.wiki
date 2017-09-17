@@ -10,7 +10,7 @@ Focalize is a 500px clone that allows users to share photos, follow other users,
 
 ### 4. Post Pictures
 
-* Users can submit photos, which will be added to their profile and shared with their followers.
+* Users can submit photos, which will be added to their profile and shared with their followers on their respective home feeds.
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature 
