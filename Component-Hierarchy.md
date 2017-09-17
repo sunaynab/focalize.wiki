@@ -25,13 +25,13 @@
       - State: `photos[:id]`,`users[:id]`, `ui`
 * `ProfileIndexContainer` + `PhotosIndex`
   + Route: `/#/users/:userId`
-  + State: `photos`, `users`
+  + State: 
   + Components: 
     - `PhotoIndexItem`
       - State: `photos[:id]`, `users[:id]`, `ui`
 * `FollowingIndexContainer` + `PhotosIndex`
   + Route: `/#/following`
-  + State: `users`, `photos`
+  + State: `photos`, `users`
   + Components:
     - `PhotoIndexItem`
       - State: `photos[:id]`,`users[:id]`, `ui`
