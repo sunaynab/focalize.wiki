@@ -24,4 +24,8 @@
 
 ## Submit Photo
 
-![Focalize Submit Photo](https://github.com/sunaynab/focalize/blob/master/Wireframes/Submit%20Photo.png)
+![Focalize Submit Photo](https://github.com/sunaynab/focalize/blob/master/Wireframes/Modal%20for%20Submit%20Photo.png)
+
+## View Photo
+
+![Focalize View Photo](https://github.com/sunaynab/focalize/blob/master/Wireframes/Modal%20for%20Detail%20Photo%20View.png)
