@@ -8,12 +8,12 @@
 ## `photos`
 * `GET /api/photos` - returns relevant photos of users that current user is following (by default users will follow the user "focalize" when they sign up.)
 * `GET /api/photos/:id` - returns photo
-* `POST /api/photo` - upload a photo
-* `DELETE /api/photo/:id` - remove a photo
+* `POST /api/photos` - upload a photo
+* `DELETE /api/photos/:id` - remove a photo
 
 ## `follows`
-* `POST /api/follow` - follow a user
-* `DELETE /api/follow` - unfollow a user
+* `POST /api/follows` - follow a user
+* `DELETE /api/follows` - unfollow a user
 
 `follows` does not have a `GET` route because these routes will render the `api/users/show.json.jbuilder` view. 
 
