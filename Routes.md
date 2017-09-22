@@ -13,7 +13,12 @@
 
 ## `follows`
 * `POST /api/follows` - follow a user
-* `DELETE /api/follows` - unfollow a user
+* `DELETE /api/follows/:id` - unfollow a user
+
+(OR)
+
+* `POST /api/users/:userId/follow`
+* `DELETE /api/users/:userId/unfollow`
 
 `follows` does not have a `GET` route because these routes will render the `api/users/show.json.jbuilder` view. 
 
